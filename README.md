@@ -1,4 +1,4 @@
-# DashGenius AI 2.0
+# DashGenius-AI
 
 AI-assisted data analytics built with Python, Streamlit, Pandas, Plotly and the OpenAI API.
 
